@@ -33,7 +33,7 @@ BattleShip-STM32-AI-D3-Sem1/
 │   └── tools/                 # pinmap.py generator for docs/wiring.html
 ├── docs/                      # heuristic_explained.html, wiring.html, PLAY.md, GAME_PRINCIPLES.md
 ├── tests/                     # Rules/scoring unit tests & run_tests.ps1
-├── Wallship_STM32_Report.pdf  # Full course report (optional: upload from Google Drive)
+├── Wallship_STM32_Report.pdf  # Full course report (20 pages)
 ├── .gitignore
 └── README.md
 ```
